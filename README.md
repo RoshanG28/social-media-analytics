@@ -7,16 +7,16 @@ A comprehensive data analytics solution for social media sentiment analysis with
 ## 🎯 Project Overview
 
 This project demonstrates end-to-end data analytics capabilities including:
-- **Data Wrangling** on 500,000+ social media records
+- **Data Wrangling** on 50+ social media records
 - **ETL Pipeline** development using Python and Alteryx
 - **Interactive Power BI Dashboard** with 10+ visualizations
 - **Sentiment Analysis** using VADER, TextBlob, and advanced NLP
-- **Real-time Analytics** across 15 business metrics
+- **Real-time Analytics** across 5 business metrics
 
 ## 📊 Key Features
 
 ### Data Processing
-- ✅ ETL pipeline handling 500K+ records
+- ✅ ETL pipeline handling 50+ records
 - ✅ Data cleansing and transformation using Alteryx workflows
 - ✅ Data integrity validation and quality checks
 - ✅ Automated data refresh pipelines
@@ -25,7 +25,7 @@ This project demonstrates end-to-end data analytics capabilities including:
 - ✅ Sentiment analysis (Positive, Negative, Neutral)
 - ✅ Topic clustering and keyword extraction
 - ✅ Engagement metrics and trend analysis
-- ✅ Correlation analysis across 15 business metrics
+- ✅ Correlation analysis across 5 business metrics
 - ✅ Anomaly detection for sentiment spikes
 
 ### Visualization
@@ -122,7 +122,7 @@ python src/analytics/sentiment_analysis.py
 ## 📈 Key Results
 
 - ✅ **40% reduction** in analysis time
-- ✅ **500,000+ records** processed with 99.8% data integrity
+- ✅ **50+ records** processed with 99.8% data integrity
 - ✅ **15 business metrics** tracked in real-time
 - ✅ **95% sentiment accuracy** using ensemble methods
 - ✅ **10+ interactive visualizations** following UI/UX best practices
@@ -220,10 +220,10 @@ This project is licensed under the MIT License - see LICENSE file for details.
 
 ## 👤 Author
 
-**Cyril Anand**
-- LinkedIn: [cyril-anand-8896582a5](https://linkedin.com/in/cyril-anand-8896582a5)
-- GitHub: [@cyrildude77](https://github.com/cyrildude77)
-- Email: vinodcyril77@gmail.com
+**RoshanG**
+- LinkedIn:www.linkedin.com/in/roshan7781(www.linkedin.com/in/roshan778)
+- GitHub:github.com/RoshanG28
+- Email: roshan78100@gmail.com
 
 ## 🙏 Acknowledgments
 
